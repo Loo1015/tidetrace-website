@@ -1,0 +1,3 @@
+# Redirect rules (Cloudflare Pages / Workers)
+/github https://github.com/Loo1015/tidetrace 302
+/server https://github.com/Loo1015/tidetrace-server 302

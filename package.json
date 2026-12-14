@@ -1,0 +1,22 @@
+{
+  "name": "tidetrace-website",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.12.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "test:smoke": "node scripts/smoke.mjs",
+    "verify": "pnpm build && pnpm test:smoke"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "^5.7.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3"
+  }
+}
